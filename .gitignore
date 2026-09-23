@@ -1,0 +1,20 @@
+# El modelo (8 GB) se descarga de HuggingFace: jpgallegoar/F5-Spanish
+modelo/
+# Entorno de Python, se reconstruye con requisitos.txt
+venv/
+# Los videos de origen y todo lo generado
+raw/
+out/
+cache/
+work/aislar/
+work/arranque/
+work/avisos/
+work/palabras.json
+__pycache__/
+*.pyc
+*.log
+
+# Ningun wav salvo los dos clips de referencia que usa el motor
+work/*.wav
+!work/cand09.wav
+!work/reg_enfasis.wav
