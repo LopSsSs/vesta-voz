@@ -1,3 +1,22 @@
+<p align="center"><img src="docs/img/banner.svg" alt="VESTA · Voz" width="100%"></p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.11-3776ab?logo=python&logoColor=white&style=flat-square">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-CUDA%2012.8-ee4c2c?logo=pytorch&logoColor=white&style=flat-square">
+  <img alt="F5-TTS" src="https://img.shields.io/badge/F5--TTS-español-c084fc?style=flat-square">
+  <img alt="GPU" src="https://img.shields.io/badge/GPU-RTX%205070-76b900?logo=nvidia&logoColor=white&style=flat-square">
+  <img alt="API" src="https://img.shields.io/badge/API-HTTP%20%3A7788-f472b6?style=flat-square">
+</p>
+
+```mermaid
+flowchart LR
+    I[casa-ia · VESTA] -->|GET /hablar?t=...| S[vesta_say.py --servidor]
+    S --> C{¿en caché?}
+    C -->|sí| W[wav al instante]
+    C -->|no| F[F5-TTS en GPU<br/>registro base / aviso]
+    F --> W
+```
+
 # VESTA · motor de voz
 
 La voz de VESTA es la voz real de David, clonada con [F5-TTS](https://github.com/SWivid/F5-TTS)
